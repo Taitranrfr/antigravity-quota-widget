@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>AntigravityQuotaWidget</AssemblyName>
+    <RootNamespace>AntigravityQuota.Widget</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>AntigravityQuotaWidget</Authors>
+    <Description>Windows 11 mini taskbar widget for monitoring Google Antigravity AI quota usage and remaining balance.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AntigravityQuota.Core\AntigravityQuota.Core.csproj" />
+  </ItemGroup>
+
+</Project>
